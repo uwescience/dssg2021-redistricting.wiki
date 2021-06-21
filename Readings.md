@@ -18,7 +18,7 @@ Becker, A., & Solomon, J. (2020). Redistricting Algorithms. arXiv preprint arXiv
 _Why not automate the process of the drawing districts?_
 
 * Need to consider the importance of human factor when there are critical tradeoffs 
-** There should be a procedural requirement to have human factor that makes it more democratic than an automated process
+* There should be a procedural requirement to have human factor that makes it more democratic than an automated process
 * Difficult to define: What is optimal? How to find the best optimal plan?
 * Pro of automation: unbiased [but it may not be possible to fully remove subjectivity - Flood fill having some element of unseen bias]
 * Con of automation: intractable due to complexity of features/combination/weighting of features
