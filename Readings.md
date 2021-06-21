@@ -6,6 +6,7 @@
 
 ## Redistricting Algorithms 
 
+
 Becker, A., & Solomon, J. (2020). Redistricting Algorithms. arXiv preprint arXiv:2011.09504.
 
 ## The Ensemble Approach to Political Redistricting
