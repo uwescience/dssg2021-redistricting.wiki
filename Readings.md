@@ -4,8 +4,9 @@
 
 ## Unintentional Gerrymandering 
 
-## Redistricting Algorithms 
+Chen, J., & Rodden, J. (2013). Unintentional gerrymandering: Political geography and electoral bias in legislatures. _Quarterly Journal of Political Science, 8_(3), 239-269.
 
+## Redistricting Algorithms 
 
 Becker, A., & Solomon, J. (2020). Redistricting Algorithms. arXiv preprint arXiv:2011.09504.
 
