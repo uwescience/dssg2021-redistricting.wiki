@@ -15,15 +15,15 @@ Chen, J., & Rodden, J. (2013). Unintentional gerrymandering: Political geography
 
 Becker, A., & Solomon, J. (2020). Redistricting Algorithms. arXiv preprint arXiv:2011.09504.
 
-Why not automate the process of the drawing districts?
-* Importance of human factor when there are critical tradeoffs 
+_Why not automate the process of the drawing districts?_
+
+* Need to consider the importance of human factor when there are critical tradeoffs 
+** There should be a procedural requirement to have human factor that makes it more democratic than an automated process
 * Difficult to define: What is optimal? How to find the best optimal plan?
 * Pro of automation: unbiased [but it may not be possible to fully remove subjectivity - Flood fill having some element of unseen bias]
 * Con of automation: intractable due to complexity of features/combination/weighting of features
-* There should be a procedural requirement to have human factor that makes it more democratic than an automated process
 
-Hard NP problem to generate all possible districting maps. Additionally, sample uniformly across space is also Hard NP problem
-
+Redistricting algos (e.g. enumeration) is a Hard NP problem to generate all possible districting maps. Additionally, sample uniformly across space is also Hard NP problem.
 
 
 
