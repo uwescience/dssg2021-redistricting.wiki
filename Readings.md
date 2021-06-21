@@ -4,6 +4,8 @@
 
 Douglas M. Spencer & Guy-Uriel Charles. 2020. “The Law of Gerrymandering,” _Political Geometry,_ (ed. Moon Duchin et al.) Boston, MA: Birkhauser Science
 
+- My notes
+
 ## Unintentional Gerrymandering 
 
 Chen, J., & Rodden, J. (2013). Unintentional gerrymandering: Political geography and electoral bias in legislatures. _Quarterly Journal of Political Science, 8_(3), 239-269.
