@@ -4,7 +4,8 @@
 
 Douglas M. Spencer & Guy-Uriel Charles. 2020. “The Law of Gerrymandering,” _Political Geometry,_ (ed. Moon Duchin et al.) Boston, MA: Birkhauser Science
 
-- My notes
+- Brief Summary of Article
+- Specific Items of Note
 
 ## Unintentional Gerrymandering 
 
