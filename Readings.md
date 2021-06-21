@@ -7,6 +7,12 @@ Douglas M. Spencer & Guy-Uriel Charles. 2020. “The Law of Gerrymandering,” _
 - Brief Summary of Article
 - Specific Items of Note
 
+- Landmark Court Cases
+> Baker v Carr (1962)
+> Gaffney v. Cummings (1973)
+> Davis v. Bandemer (1986)
+> Vieth v. Jubilerer (2004)
+
 ## Unintentional Gerrymandering 
 
 Chen, J., & Rodden, J. (2013). Unintentional gerrymandering: Political geography and electoral bias in legislatures. _Quarterly Journal of Political Science, 8_(3), 239-269.
