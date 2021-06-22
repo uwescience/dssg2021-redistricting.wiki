@@ -57,5 +57,24 @@ Redistricting algos (e.g. enumeration) is a Hard NP problem to generate all poss
 
 Clelland, J., DeFord, D., & Duchin, M. (2020). Aftermath: the ensemble approach to political redistricting. _Math Horizons, 27_(3), 34-35.
 
-- Brief Summary of Article
+- Brief Summary of Article:
+
+Gerrymanderring is defined as drawing districts to provide biased results to one political party. As an attempt to solve this issue scientists have proposed geometric techniques to detect potential gerrymanders. Even with the application of computational methods, resulting plans still favor one partisan. Districting plans are composed of graph partitions that satisfy a collection of rules determined by each state. As a result, there is no one-size-fits-all approach for taking on gerrymandering. Mathematicians around the country are using variants of Markov chain Monte Carlo to sample for a large collection of redistricting plans called an "ensemble". These plans are in turn used to generate a non gerrymandered baseline for comparisons. A certain district in the challenged plan is an outlier with respect to the ensemble if its partisan makeup is far different than the comparators. As a result, federal and state judges have adopted certain enacted maps unconstitutional as partisan gerrymanders. The ensemble method offers a breakthrough tool for detecting gerrymanders, for supporting reform efforts, and guiding mapmakers and commissions as they attempt the difficult task of drawing fair lines. 
+   
 - Specific Items of Note
+
+    *The plan can be generated from a neutral distribution (partisan distribution)
+    *The enacted should not fall within one standard deviation from the mean.
+
+How do we decide how to compare the distribution plans?
+    *Certain districts are outliers if the partisan makeup is far different than the comparators.
+    *Two different sampling methods identify the same set of outlying districts.
+    *The sampling method allows us to evaluate plans, and rules for constructing plans, in advance of adoption.
+
+General thoughts (Next Steps):
+    *How to get the data together to solve the problem that can work with the computational tools
+    *Need some geometries that expand the entire state to satisfy contiguous constraint
+    *Shapefiles datafile -> geopandas -> geodataframes (operate as a data frame, column variable geometry that’s organized as polygons, what’s the boundary of this projection)
+        o Population (descriptives)
+        o Paristan (vote totals)
+        o VRA compliant (racial demographics from Census)
