@@ -26,8 +26,12 @@ State and Federal Statutes
 
 Chen, J., & Rodden, J. (2013). Unintentional gerrymandering: Political geography and electoral bias in legislatures. _Quarterly Journal of Political Science, 8_(3), 239-269.
 
-- Brief Summary of Article
-- Specific Items of Note
+- Summary:
+
+Contrary to common perceptions that intentional gerrymandering is the main cause of partisan bias in electoral maps, the authors of this study demonstrate that patterns of human geography contribute to significant levels of bias, which they refer to as "unintentional gerrymandering." Using automated districting simulations the authors show that the electorally inefficient distribution of Democratic voters in urban population centers produces an electoral bias, which favors Republican voters.
+
+* “In majoritarian political systems like the United States, the extent to which electoral support for a party translates into legislative representation is driven by the geographical distribution of votes across districts” (p. 240)
+* Different considerations in the districting process (e.g. preserving county boundaries; compactness) can have unintended consequences sometimes with racial or partisan implications even when maps are drawn without nefarious intentions.
 
 ## Redistricting Algorithms 
 
