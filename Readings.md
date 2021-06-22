@@ -77,6 +77,6 @@ General thoughts (Next Steps):
     *How to get the data together to solve the problem that can work with the computational tools
     *Need some geometries that expand the entire state to satisfy contiguous constraint
     *Shapefiles datafile -> geopandas -> geodataframes (operate as a data frame, column variable geometry that’s organized as polygons, what’s the boundary of this projection)
-        o Population (descriptives)
-        o Paristan (vote totals)
-        o VRA compliant (racial demographics from Census)
+        * Population (descriptives)
+        * Paristan (vote totals)
+        * VRA compliant (racial demographics from Census)
