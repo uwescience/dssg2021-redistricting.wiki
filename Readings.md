@@ -53,7 +53,8 @@ Sample Algorithms: (see Table 1.1 for more details)
 5. Power Diagrams
 
 `cut edges` - object function used by practitioners to quantify compactness; cut edges counts how many pairs of neighboring units are assigned to different districts in a given plan (goal: minimize)
-    local search methods: hill climbing, simulated annealing, tabu search, evolutionary algorithms
+
+* local search methods: hill climbing, simulated annealing, tabu search, evolutionary algorithms
 
 _**Discussion**_
 
