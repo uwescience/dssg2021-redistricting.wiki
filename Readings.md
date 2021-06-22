@@ -4,22 +4,27 @@
 
 Douglas M. Spencer & Guy-Uriel Charles. 2020. “The Law of Gerrymandering,” _Political Geometry,_ (ed. Moon Duchin et al.) Boston, MA: Birkhauser Science
 
-- Brief Summary of Article
-- Specific Items of Note
+- Summary: 
 
 - Landmark Court Cases
-    * Baker v Carr (1962)
-    * Gaffney v. Cummings (1973)
-    * Davis v. Bandemer (1986)
-    * Vieth v. Jubilerer (2004)
+    * [Baker v. Carr](https://en.wikipedia.org/wiki/Baker_v._Carr) (1962) : Landmark case that engaged the Supreme Court in redistricting cases. Baker V. Carr established connection to the Equal Protection Claus of the 14th Amendment of the U.S. Constitution. Individual equality ("one person one vote") was a set standard but a standard for evaluating group harms was more difficult to clarify. 
+    * [Gaffney v. Cummings](https://en.wikipedia.org/wiki/Gaffney_v._Cummings) (1973): Applied the Constitution to partisan gerrymandering claims. Gaffney v. Cummings specifically was a bipartisan gerrymandering case; Court upheld gerrymandering plan and said it would not attempt "the impossible task of extirpating politics from what are the essentially political process of the sovereign States." Last time the Court agreed that partisan gerrymandering claims were justiciable. 
+    * [Davis v. Bandemer](https://en.wikipedia.org/wiki/Davis_v._Bandemer) (1986): Partisan gerrymandering case from Democrats in Indiana -- plaintiffs claimed that Republicans violated individual constitutional rights by redistricting to dilute the Democratic Party's political power. Justices disagreed on justiciability, with three Justices stating that federal courts regulating partisan gerrymandering was "flawed from its inception". Court majority decided that partisan gerrymandering claims were justiciable. There was attempt to articulate a judicially manageable standard set for the lower courts: "The most important of these factors are the shapes of voting districts and adherence to established political subdivisions. Other relevant considerations include the nature of the legislative procedures by which the apportionment law was adopted and legislative history reflecting contemporaneous legislative goals. To make out a case of unconstitutional partisan gerrymandering, the plaintiff should be required to offer proof concerning these factors, which bear directly on the fairness of a redistricting plan, as well as evidence concerning population disparities and statistics tending to show vote dilution. No one factor should be dispositive,” 478 U.S. at 173.
+    * [Vieth v. Jubilerer](https://en.wikipedia.org/wiki/Vieth_v._Jubelirer) (2004): Justices split on judicability, looking back to Bandemer and attempting to draw a standard for adjudicating partisan gerrymandering. Lower courts had struggled since Bandemer to agree around a workable standard. Justices disagreed on (a.) whether courts could intervene on gerrymandering cases, and (b.) what a workable standard could be in identifying partisan gerrymandering. Justice Kennedy cast a split vote, stating that partisan gerrymandering is justiciable but that they had yet to agree upon a single judicially manageable standard. 
 
 ## Unintentional Gerrymandering 
 
 Chen, J., & Rodden, J. (2013). Unintentional gerrymandering: Political geography and electoral bias in legislatures. _Quarterly Journal of Political Science, 8_(3), 239-269.
 
+- Brief Summary of Article
+- Specific Items of Note
+
 ## Redistricting Algorithms 
 
 Becker, A., & Solomon, J. (2020). Redistricting Algorithms. arXiv preprint arXiv:2011.09504.
+
+- Brief Summary of Article
+- Specific Items of Note
 
 _Why not automate the process of the drawing districts?_
 
@@ -36,3 +41,6 @@ Redistricting algos (e.g. enumeration) is a Hard NP problem to generate all poss
 ## The Ensemble Approach to Political Redistricting
 
 Clelland, J., DeFord, D., & Duchin, M. (2020). Aftermath: the ensemble approach to political redistricting. _Math Horizons, 27_(3), 34-35.
+
+- Brief Summary of Article
+- Specific Items of Note
