@@ -67,11 +67,13 @@ Gerrymanderring is defined as drawing districts to provide biased results to one
     *The enacted should not fall within one standard deviation from the mean.
 
 How do we decide how to compare the distribution plans?
+
     *Certain districts are outliers if the partisan makeup is far different than the comparators.
     *Two different sampling methods identify the same set of outlying districts.
     *The sampling method allows us to evaluate plans, and rules for constructing plans, in advance of adoption.
 
 General thoughts (Next Steps):
+
     *How to get the data together to solve the problem that can work with the computational tools
     *Need some geometries that expand the entire state to satisfy contiguous constraint
     *Shapefiles datafile -> geopandas -> geodataframes (operate as a data frame, column variable geometry that’s organized as polygons, what’s the boundary of this projection)
