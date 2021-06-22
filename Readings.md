@@ -38,8 +38,21 @@ Contrary to common perceptions that intentional gerrymandering is the main cause
 
 Becker, A., & Solomon, J. (2020). Redistricting Algorithms. arXiv preprint arXiv:2011.09504.
 
-- Brief Summary of Article
-- Specific Items of Note
+_Summary_
+
+Redistricting algorithms can be categorized into two groups: (1) generative - design new plans and (2) assessment - determine whether a plan is evident of gerrymandering
+
+Sample Algorithms:
+
+# Enumeration
+# Random Unit Assignment
+# Flood Fill
+# Iterative Merging
+# Flip Step Walk
+# Recombination Walk
+# Power Diagrams
+
+ ![Table 1.1](file:///Users/rowanaahmed/Desktop/Screen%20Shot%202021-06-22%20at%209.38.46%20AM.png)
 
 _Why not automate the process of the drawing districts?_
 
