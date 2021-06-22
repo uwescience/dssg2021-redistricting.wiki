@@ -66,13 +66,13 @@ Gerrymanderring is defined as drawing districts to provide biased results to one
 * The plan can be generated from a neutral distribution (partisan distribution)
 * The enacted should not fall within one standard deviation from the mean.
 
-How do we decide how to compare the distribution plans?
+_How do we decide how to compare the distribution plans?_
 
 * Certain districts are outliers if the partisan makeup is far different than the comparators.
 * Two different sampling methods identify the same set of outlying districts.
 * The sampling method allows us to evaluate plans, and rules for constructing plans, in advance of adoption.
 
-General thoughts (Next Steps):
+_General thoughts (Next Steps):_
 
 * How to get the data together to solve the problem that can work with the computational tools
 * Need some geometries that expand the entire state to satisfy contiguous constraint
