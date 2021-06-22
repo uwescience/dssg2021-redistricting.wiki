@@ -38,21 +38,24 @@ Contrary to common perceptions that intentional gerrymandering is the main cause
 
 Becker, A., & Solomon, J. (2020). Redistricting Algorithms. arXiv preprint arXiv:2011.09504.
 
-_Summary_
+_**Summary**_
 
 Redistricting algorithms can be categorized into two groups: (1) generative - design new plans and (2) assessment - determine whether a plan is evident of gerrymandering
 
-Sample Algorithms:
+Sample Algorithms: (see Table 1.1 for more details)
 
-# Enumeration
-# Random Unit Assignment
-# Flood Fill
-# Iterative Merging
-# Flip Step Walk
-# Recombination Walk
-# Power Diagrams
+1. Enumeration
+2. Random Unit Assignment
+3. Flood Fill
+4. Iterative Merging
+5. Flip Step Walk
+6. Recombination Walk
+5. Power Diagrams
 
- ![Table 1.1](file:///Users/rowanaahmed/Desktop/Screen%20Shot%202021-06-22%20at%209.38.46%20AM.png)
+`cut edges` - object function used by practitioners to quantify compactness; cut edges counts how many pairs of neighboring units are assigned to different districts in a given plan (goal: minimize)
+    local search methods: hill climbing, simulated annealing, tabu search, evolutionary algorithms
+
+_**Discussion**_
 
 _Why not automate the process of the drawing districts?_
 
@@ -62,7 +65,7 @@ _Why not automate the process of the drawing districts?_
 * Pro of automation: unbiased [but it may not be possible to fully remove subjectivity - Flood fill having some element of unseen bias]
 * Con of automation: intractable due to complexity of features/combination/weighting of features
 
-Redistricting algos (e.g. enumeration) is a Hard NP problem to generate all possible districting maps. Additionally, sample uniformly across space is also Hard NP problem.
+_Redistricting algos (e.g. enumeration) is a Hard NP problem to generate all possible districting maps. Additionally, sample uniformly across space is also Hard NP problem._
 
 
 
