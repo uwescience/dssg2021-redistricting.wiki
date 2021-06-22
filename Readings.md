@@ -74,11 +74,9 @@ How do we decide how to compare the distribution plans?
 
 General thoughts (Next Steps):
 
-    *How to get the data together to solve the problem that can work with the computational tools
-
-    *Need some geometries that expand the entire state to satisfy contiguous constraint
-
-    *Shapefiles datafile -> geopandas -> geodataframes (operate as a data frame, column
+* How to get the data together to solve the problem that can work with the computational tools
+* Need some geometries that expand the entire state to satisfy contiguous constraint
+* Shapefiles datafile -> geopandas -> geodataframes (operate as a data frame, column
 variable geometry that’s organized as polygons, what’s the boundary of this projection)
         * Population (descriptives)
         * Paristan (vote totals)
