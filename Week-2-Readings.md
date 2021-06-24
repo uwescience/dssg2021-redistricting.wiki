@@ -67,8 +67,6 @@ Quotes:
 
 DeFord, D., & Duchin, M. (2019). Redistricting reform in Virginia: Districting criteria in context. _Virginia Policy Review, 12_(2), 120-146.
 
-# Virginia
-
 _Context:_ [SJ306 (2019)](https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+SJ306) is a constitutional amendment that establishes a bipartisan redistricting commission. Virginia is site of much reform activity from civil rights advocacy groups.
 * Challenges include: SJ306 language is weak on how can participate in the commission; electoral data quality (precinct shapefiles are not maintained, local officials can only change precincts)
 
