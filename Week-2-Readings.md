@@ -2,6 +2,61 @@
 
 # Colorado
 
+Clelland, J., et al. (2021). Colorado in Context: Congressional Redistricting and Competing Fairness Criteria in Colorado. Journal of Computational Social Science.
+
+Summary:
+
+This article analyzes the 2011/2012 Congressional district plans in Colorado using ensemble methods to generate a large sample of plans, which can serve as a baseline from which to evaluate the relationship between partisan outcomes, the number of counties which are split, and number of competitive districts in a plan. 
+
+Using GerryChain to apply ensemble methods, the authors randomly generated hundreds of thousands of viable Colorado districting plans and then use 2018 election data to determine the likelihood of different election outcomes with these unbiased maps.
+
+Legislative History:
+
+In 2018, Colorado’s State Legislature adopted a new framework for redistricting and put control of the process in the hands of an independent commission. This new framework requires that maps must:
+	*have contiguous districts
+	*keep district populations as equal as possible
+	*preserve communities of interest and political subdivisions
+	*minimize the number of divisions when a city, county or town is divided
+	*have districts as compact as reasonably possible
+	*maximize the number of politically competitive districts
+
+And the maps must not:
+	*endeavor to protect incumbent Legislators or declared candidates for the Legislature
+	*be designed to benefit any political party
+	*be designed to or result in denying any citizen the right to vote based on race or language, or dilute any minority group’s electoral influence
+
+This new legal framework does not define compactness, and competitiveness is defined as “having a reasonable potential for the party affiliation of the district’s representative to change at least once between federal decennial censuses.”
+
+Landmark Court Cases:
+
+Wesbury v. Sanders (1964) – upheld the precedent established in Baker v. Carr (1962) that federal courts have jurisdiction in cases involving state-drawn legislative plans, particularly if they are alleged to violate the “one person, one vote” principle
+
+Reynolds v. Sims (1964) – extended the federal judicial jurisdiction and “one person, one vote” principle to state legislative districts
+
+Karcher v. Daggett (1983) – Established that it challengers to legislative plans can show that even small deviations in population between districts could have been reduced, then the state must prove the population deviations were necessary to satisfy some other legitimate goal (e.g. preserving political boundaries or compactness)
+
+Evenwel v. Abbott (2016) – established that total population (as opposed to voting-age population or citizen residents) is a valid metric for complying with one person, one vote, but did not exclude other metrics.
+
+Rucho v. Common Cause (2019) – effectively limited the Supreme Court’s jurisdiction over partisan gerrymandering cases by establishing that “Federal judges have no license to reallocate political power between the two major political parties, with no plausible grant of authority in the Constitution, and no legal standards to limit and direct their decisions.” However, allows that even though partisan gerrymandering does not violate the Equal Protection Clause, US states and Congress can pass laws to restrict partisan gerrymandering.
+
+The Legislative Council for the State of Colorado has determined that the order of precedence most consistent with the new redistricting amendments is as follows:
+1.	Population equality as required by the federal constitution
+2.	Compliance with the federal Voting Rights Act
+3.	Preserving whole communities of interest and political subdivisions
+4.	Compactness
+5.	Maximizing the number of politically competitive districts
+
+Political Landscape of Colorado:
+
+Widely considered a “purple” state since gubernatorial and presidential elections going back to 1980 have often been fairly evenly split among Republican and Democratic vote shares. The rural areas of the state (Western Slope and Eastern Plains) tend to be more conservative, while urban areas broadly trend liberal, there is notable variation to this trend. One of the larger cities in the state, Colorado Springs, is heavily conservative; while, Costilla county is consistently one of the most Democratic-voting counties in the state despite being in a rural area of Southern Colorado.
+
+Quotes:
+
+“The fundamental goal of ensemble analysis is to model the political geography of a region (in this case, the state of Colorado) in order to better understand what might be expected for a “typical” districting plan for the state.” (p. 8).
+
+“Plans may be evaluated with regard to a variety of measures: partisan balance of election results, geographic compactness of districts, competitiveness of district elections, preservation of communities of interest, racial/ethnic population within districts, etc. The key idea is to create a large number of randomly generated, valid plans that satisfy all relevant legal constraints—an “ensemble” of plans—and to use real voting data to compute the measures of interest for each plan in the ensemble. The result is a statistical range of possible outcomes for each measure, to which any proposed plan may be compared. If a proposed plan appears to be an extreme outlier compared to the ensemble, this may suggest that the plan was deliberately designed to achieve some specific goal, such as partisan gerrymandering.” (p. 8-9)
+
+
 # Massachusetts
 
 # North Carolina
