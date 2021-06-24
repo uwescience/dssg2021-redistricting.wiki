@@ -67,4 +67,30 @@ Quotes:
 
 DeFord, D., & Duchin, M. (2019). Redistricting reform in Virginia: Districting criteria in context. _Virginia Policy Review, 12_(2), 120-146.
 
+# Virginia
+
+_Context:_ [SJ306 (2019)](https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+SJ306) is a constitutional amendment that establishes a bipartisan redistricting commission. Virginia is site of much reform activity from civil rights advocacy groups.
+* Challenges include: SJ306 language is weak on how can participate in the commission; electoral data quality (precinct shapefiles are not maintained, local officials can only change precincts)
+
+_Districting Criteria:_ "Preserve opportunities to elect candidates of choice for substantial racial or ethnic minority communities... Form districts to be compact and contiguous" (p. 5)
+
+_Methods_:
+
+Recombination walk: (a.) Begin with a plan; (b.) Consider possible new plan by merging two adjacent district; (c.) Re-splitting them with spanning tree; (d.) Plan will be rejected if doesn't align to criteria/rules, plan will be accepted with some probability based on priorities set by random walk.
+
+Four types of random walk:
+
+* Neutral ensemble: Congressional district population is allowed to vary 2% above and below ideal populations and Senate districts 5% above and below ideal populations. 
+* Split ensemble: Require steps do not increase locality splits until threshold is passed, then impose exponential weighting prioritizing fewer splits. 
+* Population ensemble: Congressional district population has tighter (0.5%) or looser (5%) above and below ideal populations, and Senate districts population has tighter (2%) or looser (10%) above and below above and below ideal populations.  
+* BVAP ensemble: Order districts by Black Voting Age Population (BVAP) as share of total population. BVAP% is number of Census-identified Black residents at least 18 years of age, divided by the total number of residents at least 18 years old. 
+
+50,000 ReCom steps, discard the first 2000, ensembles include 48,000 plans
+
+_Findings_:
+
+* Population Deviation: Little measurable effects of tighter or looser limits
+* VRA: Statistical behavior of the enacted plans comports well with the ensemble designed to hit BVAP targets, with no cost to partisan fairness
+* Preserving Localities: High priority to preserving localities impact partisan scope, but eliminates most extreme partisan outcomes for both Republicans and Democrats.
+
 # Wisconsin
