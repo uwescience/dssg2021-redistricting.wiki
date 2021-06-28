@@ -129,7 +129,7 @@ Key Terms:
 
 * reversible - distribution of reversible sequence of RVs are equal
 * reducible - for a pair of states 
-![formula](https://render.githubusercontent.com/render/math?math=\sigma_{0}, \sigma_{1}, \sigma_{1})
+![formula](https://render.githubusercontent.com/render/math?math=(\sigma_{0},%20\sigma_{1}),%20\sigma_{1})
  is inaccessible from state 0 via legal transitions
 
 # Virginia 
