@@ -112,6 +112,21 @@ It is only legitimate to compare partisan outcomes against the state space of ac
 
 # Pennsylvania
 
+Assessing Significance in a Markov Chain without mixing (2017)
+Maria Chikina, Alan Frieze, and Wesley Pegden
+
+Goal: statistical test to detect that a state in reversible Markov chain is an
+outlier (not originating from) a stationary distribution without any additional info on mixing rates [alternative to bootstrapping, which might not be possible in state space]
+
+Claim: observing presented state is an $\epsilon$ outlier significant at $p=\sqrt{2\epsilon}$
+
+Assumption: Markov chain is reversible
+
+Key Terms:
+
+* reversible - distribution of reversible sequence of RVs are equal
+* reducible - for a pair of states $\sigma_{0}, \sigma_{1}$, $\sigma_{1}$ is inaccessible from $\sigma_{0}$ via legal transitions
+
 # Virginia 
 
 DeFord, D., & Duchin, M. (2019). Redistricting reform in Virginia: Districting criteria in context. _Virginia Policy Review, 12_(2), 120-146.
