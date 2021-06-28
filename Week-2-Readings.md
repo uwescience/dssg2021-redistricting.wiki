@@ -59,6 +59,55 @@ Quotes:
 
 # Massachusetts
 
+Locating the Representational Baseline: Republicans in Massachusetts
+
+Moon Duchin, Taissa Gladkova, Eugene Henninger-Voss, Ben Klingensmith, Heather Newman, & Hannah Wheelen
+
+### _**Summary**_
+
+
+MA Republicans have not won a seat in the US house of Representatives (n = 9-10 seats) since 1994, even though GOP candidates receive 30-40% two-way vote shares in statewide elections.
+
+Authors purport this is NOT a product of gerrymandering, but instead a structural feature of voting patterns.
+
+#### Part I. Arithmetic of Republican Underperformance
+
+* "uniformity can block desired representational outcomes for a group in the numerical minority"
+
+`numerical uniformity` -  vote shares across building-block units are extrememly consistent
+
+issue: it is numerically impossible to build R-favoring collection of towns/precincts with enough population to be a Congressional district (even without requiring contiguity, compactness, other spatial constraints) -> low variance in GOP town/precinct voting results
+
+Naive Bounds on Gerrymandering: 
+
+If Party X has a vote share of 0 <= V <= 1, and has just over 50% of votes in districts it wins, and 0% in losing districts (most efficient), then seat share will be 2V
+
+If Party X is inefficient and V < 0.5, can lose all districts. If V > 0.5, it's opponent will have 1-V share, and if opponent is efficient, O will have 2(1-V) = 2 - 2V seat share, leaving 1 - (2-2V) = 2V -1 minimum seat share for party X
+
+bounds: 2V -1 to 2V if V > 0.5
+
+Low variance in voting patterns prevent minority party from capturing seats
+
+
+#### Part II. Geometry of Republican Underperformance
+Even when numerically feasible, not spatially possible to create districts favoring Republicans (contiguous) because GOP favored areas are scattered 
+
+The clustering patterns in MA are uniform; only when high-variance in voting patterns are present, are there spatial clusters
+
+
+
+### _Analysis Considerations_
+
+* study of votes, not voters (data that is available)
+* `efficiency gap` - EG - measure of parity of wasted votes ($EG = 2V - S - \frac{1}{2}$), where `V` is vote share and `S` is seat share 
+** rule of thumb - 8% could flag gerrymandering, but a score below 11% was impossible to achieve regardless of how redistricting plans are drawn in MA
+
+
+
+Takeaway:
+
+It is only legitimate to compare partisan outcomes against the state space of actual possibilities to determine presence of gerrymandering. Range of possible representational outcomes under valid redistricting is not always in keeping with the range that classic modleing appraoches predict from vote share alone
+
 # North Carolina
 
 # Pennsylvania
