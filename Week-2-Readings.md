@@ -99,8 +99,8 @@ The clustering patterns in MA are uniform; only when high-variance in voting pat
 ### _Analysis Considerations_
 
 * study of votes, not voters (data that is available)
-* `efficiency gap` - EG - measure of parity of wasted votes ($EG = 2V - S - \frac{1}{2}$), where `V` is vote share and `S` is seat share 
-** rule of thumb - 8% could flag gerrymandering, but a score below 11% was impossible to achieve regardless of how redistricting plans are drawn in MA
+* `efficiency gap` - EG - measure of parity of wasted votes `EG = 2V - S - 1/2`, where `V` is vote share and `S` is seat share 
+* rule of thumb - 8% EG could flag gerrymandering, but a score below 11% was impossible to achieve regardless of how redistricting plans are drawn in MA
 
 
 
