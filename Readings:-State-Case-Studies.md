@@ -1,4 +1,3 @@
-# Alaska
 
 # Colorado
 
@@ -56,7 +55,6 @@ Quotes:
 
 “Plans may be evaluated with regard to a variety of measures: partisan balance of election results, geographic compactness of districts, competitiveness of district elections, preservation of communities of interest, racial/ethnic population within districts, etc. The key idea is to create a large number of randomly generated, valid plans that satisfy all relevant legal constraints—an “ensemble” of plans—and to use real voting data to compute the measures of interest for each plan in the ensemble. The result is a statistical range of possible outcomes for each measure, to which any proposed plan may be compared. If a proposed plan appears to be an extreme outlier compared to the ensemble, this may suggest that the plan was deliberately designed to achieve some specific goal, such as partisan gerrymandering.” (p. 8-9)
 
-
 # Massachusetts
 
 Locating the Representational Baseline: Republicans in Massachusetts
@@ -64,7 +62,6 @@ Locating the Representational Baseline: Republicans in Massachusetts
 Moon Duchin, Taissa Gladkova, Eugene Henninger-Voss, Ben Klingensmith, Heather Newman, & Hannah Wheelen
 
 ### _**Summary**_
-
 
 MA Republicans have not won a seat in the US house of Representatives (n = 9-10 seats) since 1994, even though GOP candidates receive 30-40% two-way vote shares in statewide elections.
 
@@ -88,12 +85,10 @@ bounds: 2V -1 to 2V if V > 0.5
 
 Low variance in voting patterns prevent minority party from capturing seats
 
-
 #### Part II. Geometry of Republican Underperformance
 Even when numerically feasible, not spatially possible to create districts favoring Republicans (contiguous) because GOP favored areas are scattered 
 
 The clustering patterns in MA are uniform; only when high-variance in voting patterns are present, are there spatial clusters
-
 
 
 ### _Analysis Considerations_
@@ -103,12 +98,9 @@ The clustering patterns in MA are uniform; only when high-variance in voting pat
 * rule of thumb - 8% EG could flag gerrymandering, but a score below 11% was impossible to achieve regardless of how redistricting plans are drawn in MA
 
 
-
 Takeaway:
 
 It is only legitimate to compare partisan outcomes against the state space of actual possibilities to determine presence of gerrymandering. Range of possible representational outcomes under valid redistricting is not always in keeping with the range that classic modleing appraoches predict from vote share alone
-
-# North Carolina
 
 # Pennsylvania
 
@@ -117,7 +109,6 @@ Maria Chikina, Alan Frieze, and Wesley Pegden
 
 Goal: statistical test to detect that a state in reversible Markov chain is an
 outlier (not originating from) a stationary distribution without any additional info on mixing rates [alternative to bootstrapping, which might not be possible in state space]
-
 
 Claim: observing presented state is an ![formula](https://render.githubusercontent.com/render/math?math=\epsilon)
 outlier significant at 
@@ -159,5 +150,3 @@ _Findings_:
 * Population Deviation: Little measurable effects of tighter or looser limits
 * VRA: Statistical behavior of the enacted plans comports well with the ensemble designed to hit BVAP targets, with no cost to partisan fairness
 * Preserving Localities: High priority to preserving localities impact partisan scope, but eliminates most extreme partisan outcomes for both Republicans and Democrats.
-
-# Wisconsin
