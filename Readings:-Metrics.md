@@ -1,6 +1,6 @@
 # Compactness
 
-Barnes, R., & Solomon, J. (2020). Gerrymandering and compactness: Implementation flexibility and abuse. Political Analysis, 1-19.
+Barnes, R., & Solomon, J. (2020). Gerrymandering and compactness: Implementation flexibility and abuse. Political Analysis, 1-19. (Katherine)
 
 # Efficiency Gap
 
