@@ -36,7 +36,7 @@ Scores can be updated to accommodate political boundaries. For Convex hull and R
 
 # Efficiency Gap
 
-Bernstein, M., & Dutchin, M. (2017). A Formula Goes to Court: Partisan Gerrymandering and the Efficiency Gap. Notices of the American Mathematical Society, 1-6. (Michael)
+Bernstein, M., & Dutchin, M. (2017). A Formula Goes to Court: Partisan Gerrymandering and the Efficiency Gap. Notices of the American Mathematical Society, 1-6.
 
 _**Summary**_:
 
