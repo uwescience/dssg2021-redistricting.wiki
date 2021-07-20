@@ -54,7 +54,7 @@ _**Specific Items of Note**_:
 * And if there are several adjacent districts where most of the wasted votes are on the losing side, then it may be a “cracked” plan.
 * EG is a signed measure of how much more vote share is wasted by supporters of party A than B.
 * If EG is large and positive, the districting plan is deemed unfair to A.
-* EG  0 indicates a fair plan, as the two parties waste about an equal number of votes.
+* EG = 0 indicates a fair plan, as the two parties waste about an equal number of votes.
 * Stephanopoulos-McGhee writes that this definition “captures, in a single tidy number, all of the packing and cracking decisions that go into a district plan.”
 * Since in real life no districting plan will have efficiency gap of exactly 0, EG = 0.8 correspond to a historically robust threshold for unacceptable partisan gerrymandering.
 
