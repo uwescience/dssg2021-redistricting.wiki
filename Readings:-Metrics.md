@@ -38,6 +38,33 @@ Scores can be updated to accommodate political boundaries. For Convex hull and R
 
 Bernstein, M., & Dutchin, M. (2017). A Formula Goes to Court: Partisan Gerrymandering and the Efficiency Gap. Notices of the American Mathematical Society, 1-6. (Michael)
 
+_**Summary**_:
+
+Gerrymandering is manipulating shapes of U.S. congressional and legislative districts in order to obtain a preferred outcome. A proposal has been advanced to detect unconstitutional partisan gerrymandering with a simple formula called the efficiency gap (EG) which is a straight proportional comparison of votes to seats. EG can be computed based on voting data from a single election: if the result exceeds a certain threshold (0.08), then the districting plan has been found to have discriminatory partisan effect. The court affirms EG not as a conclusive indicator, but only as persuasive “corroborative evidence of an aggressive partisan gerrymander.” EG could be a useful component of a broader analysis. One of the most promising directions in the detection of gerrymandering is the use of supercomputing algorithms that can take multiple indicators into account simultaneously.
+
+_**Specific Items of Note**_:
+
+* Packing: when you seek to stuff your opponents into districts with very high percentages.
+* Cracking: when you disperse your opponents into several districts in numbers too small to predominate.
+* Both Packing and Cracking generate wasted votes by your opponents and thus reduce your opponent share of seats relative to their share of the vote cast.
+* The efficiency gap (EG) is a simple numeric score proposed to detect and reject unfair congressional and legislative maps that are rigged to keep one party on top in a way that is unresponsive to voter preferences. 
+* Wasted votes, in the EG formulation, are any votes cast for the losing side or votes cast for the winning side in excess of the 50% needed to win.
+* If (nearly) all the wasted votes belong to the winning side, it’s a “packed” district.
+* If (nearly) all the wasted votes belong to the losing side, it’s a “competitive” district.
+* And if there are several adjacent districts where most of the wasted votes are on the losing side, then it may be a “cracked” plan.
+* EG is a signed measure of how much more vote share is wasted by supporters of party A than B.
+* If EG is large and positive, the districting plan is deemed unfair to A.
+* EG  0 indicates a fair plan, as the two parties waste about an equal number of votes.
+* Stephanopoulos-McGhee writes that this definition “captures, in a single tidy number, all of the packing and cracking decisions that go into a district plan.”
+* Since in real life no districting plan will have efficiency gap of exactly 0, EG = 0.8 correspond to a historically robust threshold for unacceptable partisan gerrymandering.
+
+_General thoughts (Next Steps):_
+
+* If the Supreme Court were to enshrine the efficiency gap as a dispositive indicator of partisan gerrymandering, it would be sure to produce false positives as well as false negatives with respect to any common-sense understanding of political unfairness.
+* The role of EG in legal landscape is much more complex. A lot of care, including further statistical testing and modeling, is required to use EG responsibly.
+* On this view, the efficiency gap quantifies the level of bonus that should be enjoyed by the winner: a party with 60% of the vote should have 70% of the seats, a party with 70% of the vote should have 90% of the seats, etc.
+
+
 # Partisan Fairness 
 
 Deford, Daryl et al. (2021). “Implementing partisan symmetry: Problems and paradoxes.” Political Analysis.
