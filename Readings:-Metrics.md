@@ -94,8 +94,3 @@ The use of these scores can create paradoxes in which the score makes a sign err
 “When there is an extremely skewed outcome (with a vote share for one party exceeding 75%), we will show that paradoxes always occur, just as a matter of arithmetic. But even for less skewed elections with a vote share between 62.5 and 75% for the leading party—which frequently occur in practice!—mundane realities of political geography can force these sign paradoxes” (p. 9)
 
 “The Characterization Theorem shows that a putatively perfect symmetry score is nothing more and nothing less than a requirement that the vote shares in the districts be arranged symmetrically on the number line. Someone who wishes to assert that partisan symmetry is really about some principle—majority rule, responsiveness, equality of opportunity, etc—would have to explain why that principle is captured by the simple arithmetic of vote share spacing. With this framing, it is more difficult to argue that symmetry captures any essential ingredient of civic fairness” (p. 17).
-
-
-Spatial Efficiency (Rowana)
-
-# Representation Scores
